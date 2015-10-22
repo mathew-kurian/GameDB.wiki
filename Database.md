@@ -5,4 +5,5 @@ For ease of data collecting and analysis, the entries can be sorted in order of 
 Four models are currently provided--Games, Companies, and Platforms. The Games model contains the attributes ID, Name, Genre, Theme, Release Date, Publisher, Developer, and Summary. The Company model contains attributes Name, Location, Games, Year, CEO, COO, and Employee Count. The Platform model contains attributes Name, Release Date, Rating, Number of Units, and Generation. As mentioned before, each entry in the database will also have its own individual page which displays all available information on it in a clear manner. 
 
 Many of the models contain interconnected information. For example, Games has the attribute Publisher, which are itself a model. For details on how models are related to each other, refer to the class diagram. As such, the user will be able to move from model to model through links. 
-At the moment the actual data has not yet been implemented into the models
+
+At the moment the actual data has not yet been implemented into the models.
