@@ -1,3 +1,3 @@
-In order to meet the aforementioned requirements and maximize usability, the 4Play team developed a two module system which consisting of  a web server and a database. The web server presents the information stored in a database in a manner consumable by clients. The following subsections will discuss 4Play’s design decisions and explicate how each module works.
+In order to meet the aforementioned requirements and maximize usability, the 4Play team developed a two module system which consists of  a web server and a database. The web server presents the information stored in a database in a manner consumable by clients. The figure displayed below shows the high-level input/output model of the system. The following subsections will discuss 4Play’s design decisions and explicate how each module works. 
 
 ![Imgur](http://i.imgur.com/KO0FcbD.png)
