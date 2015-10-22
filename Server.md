@@ -1,1 +1,1 @@
-The server is responsible for handling all client requests to access the website. Design choices regarding software and services used to create the server are illustrated below.
+The server is responsible for handling all client requests to access the website. Design choices regarding software and services used to create the server are illustrated in the sections that follow.
