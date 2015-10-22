@@ -8,3 +8,5 @@ Four models are currently provided--Games, Companies, and Platforms. The Games m
 Many of the models contain interconnected information. For example, Games has the attribute Publisher, which are itself a model. For details on how models are related to each other, refer to the class diagram. As such, the user will be able to move from model to model through links. 
 
 At the moment the actual data has not yet been implemented into the models.
+
+![](https://raw.githubusercontent.com/bluejamesbond/cs373-idb/gh-pages/UML_Diagram.png)
