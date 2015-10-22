@@ -4,3 +4,4 @@ On the front end, the database which contains the models (see section Database) 
 
 ![Imgur](http://i.imgur.com/wETmzkv.png)
 
+![Imgur](http://i.imgur.com/L6mmgVC.png)
