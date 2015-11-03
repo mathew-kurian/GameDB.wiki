@@ -1,6 +1,6 @@
 #4PlayDB
 
-1. [[Home]]
+1. [[Introduction]]
 2. [[Use Cases|Use Cases]]
 3. [[Requirements|Requirements]]
 4. [[Design|Design]]  
