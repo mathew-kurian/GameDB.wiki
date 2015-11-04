@@ -4,7 +4,7 @@
 2. [[Introduction]]
 3. [[Use Cases|Use Cases]]
 4. [[Requirements|Requirements]]
-5. [[Design|Design]]  
+5. [[Design and Implementation|Design and Implementation]]  
     1. [[Server|Server]]  
     2. [[Database|Database]]  
     3. [[Rest API|Rest API]]  
