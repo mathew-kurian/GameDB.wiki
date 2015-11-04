@@ -1,3 +1,3 @@
 As per the requirements of this project, a database is employed in this project to store, sort, and present the information. After careful review, the team has adopted a tri-modular entity: games, platforms, and companies. Below is a UML diagram that depicts the relationships between the models in our database. The following subsections delve into more detail regarding the structure of these tables and their relationships, as well as to the reasons why we chose to design them in the way that we did. 
 
-![](https://github.com/bluejamesbond/cs373-idb/blob/master/UMLDiagram.png)
+/other![](https://github.com/bluejamesbond/cs373-idb/blob/master/UMLDiagram.png)
