@@ -11,7 +11,7 @@
   - [Usability Tests](#usability-tests)
     - [Compatibility](#compatibility)
     - [Caching](#caching)
-  - [Rest API Testing](#rest-api-testing)
+  - [Rest API Tests](#rest-api-tests)
     - [Discuss different components here...](#discuss-different-components-here)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -63,6 +63,6 @@ Browser compatibility...
 
 Browser caching and bandwidth - discuss page size and data minification. GZIP. 4Play uses HTML5 app-manifest
 
-### Rest API Testing
+### Rest API Tests
 
 #### Discuss different components here...
