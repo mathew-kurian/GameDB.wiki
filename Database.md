@@ -40,6 +40,57 @@ Each model is initially reached through a "summary" style homepage, where all av
 
 #### SQLAlchemy
 
+The team relied on the Python library called SQLAlchemy in order to convert the SQL entities into object relational mapping. Dubbed ORM, the mapping allows users to access the entities as objects which can then be read and modified without the direct use of SQL queries.
+
+#### Tables
+The Table API allows users to define the mapping between SQL columns and object attributes. This ensures that all database-dependent code is both concise and readably.
+
+```Python
+class Company(Base, Serializer):
+  # ...
+  description = Column(Text(4294967295))
+```
+
+Usage:
+
+```Python
+electronicArts = session.query(Company).get(1)
+print(electronicArts.description)
+```
+
+#### Relationships
+One of the most powerful features of SQLAlchemy is the Relationship API. The API allows developers to include attributes in model that require an join with related tables. In the following example, the Game model has "hybrid" attribute which performs an inner join during runtime.
+
+```Python
+class Game(Base, Serializer):
+  __tablename__ = 'games'
+    # ...
+  images = relationship(Url, primaryjoin=and_(Url.entity_id == id, Url.entity == __tablename__, Url.type == 'image'),
+                          foreign_keys=[Url.entity_id], viewonly=True)
+```
+
+#### Views
+Although SQLAlchemy does bind to the the optimized views feature that SQL offers, the ORM does imitate the feature by allowing developers to create tables based on a query. The following example shows the 4Play `CompanyPlatform` table which is used to optimize the "indirect" association between Companies and Platforms.
+
+``` Python
+class CompanyPlatform(Base, Serializer):
+    __public__ = ['company_id', 'platform_id', 'platform_name', 'company_name', 'platform_deck', 'company_deck']
+    __mapper_args__ = {
+        'primary_key': [GameCompany.company_id, GamePlatform.platform_id]}
+    __table__ = select(
+        [GameCompany.company_id, GamePlatform.platform_id, GamePlatform.platform_name.label('platform_name'),
+         GameCompany.company_name.label('company_name'), GamePlatform.platform_deck.label('platform_deck'),
+         GameCompany.company_deck.label('company_deck'), GamePlatform.platform_image.label('platform_image'),
+         GameCompany.company_image.label('company_image')]). \
+        select_from(
+        join(GameCompany, GamePlatform,
+             GameCompany.game_id == GamePlatform.game_id)
+    ).distinct().group_by('company_id', 'platform_id').alias()
+```
+
+
+In the end, the modularity, functionality, and maintainability offered by SQLAlchemy outweighed the steep learning curve.
+
 #### Presentation
 
 For ease of data collecting and analysis, the entries can be sorted in order of a particular attribute. For example, the table of video game titles can be sorted by ascending or descending release dates. This behavior is prompted by clicking on the headers of the columns. The feature allows users to organize information in the way that is most convenient for them. The individual entries can be clicked on to expand into a full webpage with more extensive information on the subject, including photos as well as information that could not be clearly presented in the initial table.
