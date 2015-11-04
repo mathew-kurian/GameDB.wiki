@@ -1,9 +1,10 @@
 #4PlayDB
 
-1. [[Introduction]]
-2. [[Use Cases|Use Cases]]
-3. [[Requirements|Requirements]]
-4. [[Design|Design]]  
+1. [[Home]]
+2. [[Introduction]]
+3. [[Use Cases|Use Cases]]
+4. [[Requirements|Requirements]]
+5. [[Design|Design]]  
     1. [[Server|Server]]  
         1. [[Stack|Stack]]  
         2. [[Rest API|Rest API]]  
@@ -11,5 +12,5 @@
         1. [[Infrastructure|Infrastructure]]  
         2. [[Models|Models]]
         3. [[Unit Tests|Unit Tests]]  
-5. [[Links|Links]]
-6. [[Conclusion|Conclusion]]
+6. [[Links|Links]]
+7. [[Conclusion|Conclusion]]
