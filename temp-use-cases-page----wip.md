@@ -5,8 +5,8 @@
 The user can:
 * Navigate through the website through the navbar as well as hyperlinks on the pages
 * Browse through the complete database, including 3 models
-*
-
+* Sort the database in order of any of the attributes
+* 
 
 In addition, the more interested or advanced user can:
 * Learn more about the team through the About page
