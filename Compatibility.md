@@ -1,0 +1,3 @@
+An important problem encountered in any web application project is that of maintaining compatibility across many browsers and many platforms. When we designed this project, we set out with the goal of providing accessibility to as many users as possible, so this was one problem we set out to solve in the most efficient and effective manner possible.
+
+The first step we took was ensuring that our website was uniform and fluid across different platforms, specifically trying it against personal computers and cell phones. To accomplish this, 
