@@ -1,2 +1,2 @@
-[Site](4playdb.me)
+[Site](4playdb.me) <br>
 [API Documentation](http://docs.games10.apiary.io/)
