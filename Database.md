@@ -7,10 +7,10 @@
   - [Models](#models)
     - [Design](#design)
     - [SQLAlchemy](#sqlalchemy)
-    - [Tables](#tables)
-    - [Relationships](#relationships)
-    - [Views](#views)
-    - [Presentation](#presentation)
+      - [Tables](#tables)
+      - [Relationships](#relationships)
+      - [Views](#views)
+  - [Presentation](#presentation)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -46,7 +46,7 @@ Each model is initially reached through a "summary" style homepage, where all av
 
 The team relied on the Python library called SQLAlchemy in order to convert the SQL entities into object relational mapping. Dubbed ORM, the mapping allows users to access the entities as objects which can then be read and modified without the direct use of SQL queries.
 
-#### Tables
+##### Tables
 The Table API allows users to define the mapping between SQL columns and object attributes. This ensures that all database-dependent code is both concise and readably.
 
 ```Python
@@ -62,7 +62,7 @@ electronicArts = session.query(Company).get(1)
 print(electronicArts.description)
 ```
 
-#### Relationships
+##### Relationships
 One of the most powerful features of SQLAlchemy is the Relationship API. The API allows developers to include attributes in model that require an join with related tables. In the following example, the Game model has "hybrid" attribute which performs an inner join during runtime.
 
 ```Python
@@ -73,7 +73,7 @@ class Game(Base, Serializer):
                           foreign_keys=[Url.entity_id], viewonly=True)
 ```
 
-#### Views
+##### Views
 Although SQLAlchemy does bind to the the optimized views feature that SQL offers, the ORM does imitate the feature by allowing developers to create tables based on a query. The following example shows the 4Play `CompanyPlatform` table which is used to optimize the "indirect" association between Companies and Platforms.
 
 ``` Python
@@ -95,6 +95,6 @@ class CompanyPlatform(Base, Serializer):
 
 In the end, the modularity, functionality, and maintainability offered by SQLAlchemy outweighed the steep learning curve.
 
-#### Presentation
+### Presentation
 
 For ease of data collecting and analysis, the entries can be sorted in order of a particular attribute. For example, the table of video game titles can be sorted by ascending or descending release dates. This behavior is prompted by clicking on the headers of the columns. The feature allows users to organize information in the way that is most convenient for them. The individual entries can be clicked on to expand into a full webpage with more extensive information on the subject, including photos as well as information that could not be clearly presented in the initial table.
