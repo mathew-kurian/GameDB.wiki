@@ -1,1 +1,1 @@
-This section presents the design decisions we faced as we designed our user interface. It will discuss how we determined our method of presenting content and how we decided on what content to present.
+This section talks about the design decisions we faced as we designed our user interface. It will discuss how we determined our method of presenting content and how we decided on what content to present.
