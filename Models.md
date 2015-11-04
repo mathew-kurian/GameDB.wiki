@@ -1,3 +1,14 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [Existing Models](#existing-models)
+  - [Games](#games)
+  - [Company](#company)
+  - [Platform](#platform)
+- [Relationships Between Models](#relationships-between-models)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ##Existing Models#
 
 ### Games #
@@ -19,7 +30,7 @@
 * LocationCity
 * LocationState
 * LocationCountry
-* Phone 
+* Phone
 * Images
 * Website
 * Description
@@ -38,7 +49,7 @@
 * Companies
 * Games
 
-Each entry in the database will have its own individual page which displays all available information on it in a clear manner. 
+Each entry in the database will have its own individual page which displays all available information on it in a clear manner.
 
 ##Relationships Between Models#
 
