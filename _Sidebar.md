@@ -1,6 +1,6 @@
 # **[4PlayDB](http://4playdb.me)**
 
-1. [[Welcome]]
+1. [[Home]]
 2. [[Introduction]]
 3. [[Use Cases|Use Cases]]
 4. [[Requirements|Requirements]]
