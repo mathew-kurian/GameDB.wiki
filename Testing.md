@@ -57,7 +57,9 @@ Since 4Play's primary use case is through its front-end, the team carefully insp
 
 #### Compatibility
 
-Supported browsers include Chrome, Firefox, and Safari. However, due to the lack of consistent CSS support in Internet Explorer and Edge, some rendering issues have been noticed. These issues were seen only sporadically on specific machines.
+An important problem encountered in any web application project is that of maintaining compatibility across many browsers and many platforms. When we designed this project, we set out with the goal of providing accessibility to as many users as possible, so this was one problem we set out to solve in the most efficient and effective manner possible.
+
+The first step we took was ensuring that our website was uniform and fluid across different platforms, specifically trying it against personal computers and cell phones. Supported browsers include Chrome, Firefox, and Safari both mobile and desktop versions. However, due to the lack of consistent CSS support in Internet Explorer and Edge, some rendering issues have been noticed. These issues were seen only sporadically on specific machines.
 
 #### Caching
 
