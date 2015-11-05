@@ -25,6 +25,7 @@ In addition, the more interested or advanced user can:
 * Learn about the process through which the webpage was created, also on the About page
 * Find out the sources from which the data on the site was collected from
 * Use the RESTful API to obtain the data for their own use
+* Read more about the API through the documentation on Apiary
 
 While using the API, the user can:
 * Use an ID to identify the entries
