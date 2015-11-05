@@ -1,3 +1,11 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Cases](#cases)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 4Play aims to allow the average user access to information on various aspects of the video games industry. We expect the user to execute the following actions.
 
 ###Cases#

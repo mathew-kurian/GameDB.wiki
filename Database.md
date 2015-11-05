@@ -4,8 +4,8 @@
 
 - [Database](#database)
   - [Infrastructure](#infrastructure)
+    - [Model Attributes](#model-attributes)
     - [Relationships Between Models](#relationships-between-models)
-      - [Association and Multiplicity](#association-and-multiplicity)
     - [UML Diagram](#uml-diagram)
   - [Models](#models)
     - [SQLAlchemy](#sqlalchemy)
@@ -37,11 +37,29 @@ The system also features supporting entities in order to store associations betw
 
 Additionally, the team designed a `URLs` table to store information about embedded media for the aforementioned entities.
 
+#### Model Attributes
+
+| Table     | Columns     |
+| :------------- | :------------- |
+| Games       | ID, Name, Release Date, Genre, Description, Deck, Videos⁺, Images⁺, Developers⁺, Publishers⁺, Platforms⁺ |
+| Companies | ID, Name, LocationAddress, LocationCity, LocationState, LocationCountry, Phone, Videos⁺, Images⁺, Website, Description, DevelopedGames⁺, PublishedGames⁺, Platforms⁺ |
+| Platforms | ID, Name, ReleaseDate, Price, OnlineSupport, Description, Deck, Videos⁺, Images⁺, Companies⁺, Games⁺ |
+| GamePlatform | Game_ID, Platform_ID, Game_Deck⁺, Platform_Deck⁺ |
+| GameCompany | Game_ID, Company_ID, Game_Deck⁺, Company_Deck⁺ |
+| CompanyPlatform⁺⁺ | Platform_ID, Company_ID, Platform_Deck⁺, Company_Deck⁺ |
+| URLs | ID, Source, Entity_ID, Entity_Type |
+
+⁺ Retrieved on access by SQLAlchemy  
+⁺⁺ View
+
 #### Relationships Between Models
 
-Many of the models contain interconnected information. For example, Games has the attribute Publisher, which are itself a model. For details on how models are related to each other, refer to the class diagram in the previous section. As such, the user will be able to move from model to model through links. In terms of data modeling, the team has placed importance in understanding the association relationships between the models and ensuring the foreign key constraint is applied on the dataset. Additionally, due to the many-to-many relationships that were encountered in the initial diagrams, the team has introduced association tables between Games and Companies as well as between Games and Platforms. Since the underlying database management service (DBMS) follows the relational algebra techniques (RDBMS), understanding the relationship to the Platform table can be achieved via an innerjoin with the association tables. This allows for us to efficiently query information between Companies and Platforms.
+Many of the models contain interconnected information. For example, Games has the attribute Publisher, which are itself a model. For details on how models are related to each other, refer to the class diagram in the previous section. As such, the user will be able to move from model to model through links. In terms of data modeling, the team has placed importance in understanding the association relationships between the models and ensuring the foreign key constraint is applied on the dataset. Additionally, due to the many-to-many relationships that were encountered in the initial diagrams, the team has introduced association tables between Games and Companies as well as between Games and Platforms. Since the underlying database management service (DBMS) follows the relational algebra techniques (RDBMS), understanding the relationship to the Platform table can be achieved via an innerjoin with the association tables. This allows for us to efficiently query information between Companies and Platforms. Since there are connected tables, there are two association tables:
 
-##### Association and Multiplicity
+- GamesPlatform
+- GamesCompanies
+
+Also, the system uses a materialized view called CompanyPlatform which is used to complete the 3 way relationship with minimal data duplication.
 
 #### UML Diagram
 

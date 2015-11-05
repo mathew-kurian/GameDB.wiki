@@ -3,7 +3,10 @@
 
 
 - [Server](#server)
-    - [Stack](#stack)
+    - [Flask](#flask)
+      - [Stack](#stack)
+    - [Preprocessor](#preprocessor)
+      - [Stack](#stack-1)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -11,21 +14,17 @@
 
 The server is responsible for handling all client requests to access the website. Design choices regarding software and services used to create the server are illustrated in the sections that follow.
 
-#### Stack
+#### Flask
 
-The 4Play server module features the following components:
-* Support from a Flask web framework running on Python 3.4
-* Flask Compressor module which minimizes the webpage footprint and improves caching on the client side
-* PyJade - a template engine that converts the Jade minimal-HTML to HTML5 compatible documents
-* Background preprocessor running on NodeJS - used to compile and bundle JavaScript libraries. Features include:
-  * GruntJS task runner - simplifies steps required for preparing files for the server - allows workflow to be completed in a single line (see figure 1 for a list of processes packaged into Grunt)
-  * Compiles JSX and front-end React framework to ensure ECMA5 compatability.
+An integral component of the system is the Python Flask framework. The framework effectively maps incoming requests to the correct handler which in turn serves the correct content. The system also relies on a Compressor module which minimizes the webpage footprint and improves caching on the client side. A template engine called PyJade converts the Jade minimal-HTML to HTML5 compatible documents. The user interface is written using JavaScript, in conjunction with React, HTML, and CSS with extension SASS.
 
-The decision to rely on the NodeJS preprocessor came after the rise in popularity of the NPM package manager which has certainly improved the flexibility of ReactJS with the aid of the open source community. The NodeJS framework also allowed for lightweight creation and maintenance of servers in JavaScript, which is the primary language used in our front-end development (semi-isomorphic).
+#####  Stack
 
-On the front end, the database which contains the models (see section Database) is implemented through Python with the use of the SQLAlchemy toolkit. The database is referenced in the framework, set up using Flask. The user interface is written using JavaScript, in conjunction with React, HTML, and CSS with extension SASS.
+![](http://i.imgur.com/L6mmgVC.png)  
 
-**Figure 1**  
-![Imgur](http://i.imgur.com/wETmzkv.png)  
-**Figure 2**  
-![Imgur](http://i.imgur.com/L6mmgVC.png)  
+#### Preprocessor
+One major component of the Server is the preprocessor. The preprocessor prepares the JavaScript and CSS for the front end. In order to automate the process, the team employed GruntJS using the NodeJS platform. The decision to rely on the NodeJS preprocessor came after the rise in popularity of the NPM package manager which has certainly improved the flexibility of ReactJS with the aid of the open source community. The NodeJS framework also allowed for lightweight creation and maintenance of servers in JavaScript, which is the primary language used in our front-end development (semi-isomorphic).
+
+##### Stack
+
+![](http://i.imgur.com/wETmzkv.png)  
