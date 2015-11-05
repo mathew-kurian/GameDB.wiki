@@ -66,4 +66,4 @@ In order to reduce bandwidth and maximize the browser caching, the team leverage
 
 ### Rest API Tests
 
-The team has also performed some REST API tests. These tests were conducted by performing an HTTP Request to the server and ensuring the data matches the information in the DB. In doing so, the team verified the correctness of the serialization offered by the SQLAlchemy models. Additional metrics such as response time and status code were were verified.
+The team has also performed some REST API tests. These tests were conducted by performing an HTTP Request to the server and ensuring the data matches the information in the DB. In doing so, the team verified the correctness of the serialization offered by the SQLAlchemy models. Additional metrics such as response time and status code were also verified.
