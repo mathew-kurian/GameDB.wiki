@@ -10,6 +10,8 @@
     3. [[Rest API]]  
 6. [[Testing]]  
 7. [[Content]]  
+    1. [[Media]]
+    2. [[Compatibility]]
 8. [[Sources]]
 9. [[Links]]
 10. [[Conclusion]]
