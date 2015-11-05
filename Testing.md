@@ -29,7 +29,7 @@ The unit tests that we have written serve to ensure that queries to our database
 
 ####  Tuning
 
-n addition to the minimum functionality, we hope to prove that our data model performs well. Since the team placed a requirement of 300ms (max duration) for each database query, the team has also focused on the execution time of each test. The following sections discuss some performance attributes that team took into consideration.
+In addition to the minimum functionality, we hope to prove that our data model performs well. Since the team placed a requirement of 300ms (max duration) for each database query, the team has also focused on the execution time of each test. The following sections discuss some performance attributes that team took into consideration.
 
 ##### Indexing
 
