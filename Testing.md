@@ -53,16 +53,16 @@ GamePlatform.platform_image = column_property(
 
 ### Usability Tests
 
-Testing from visual inspection..
+Since 4Play's primary use case is through its front-end, the team carefully inspected the interface across many environments to ensure readability. 
 
 #### Compatibility
 
-Browser compatibility...
+Supported browsers include Chrome, Firefox, and Safari. However, due to the lack of consistent CSS support in Internet Explorer and Edge, some rendering issues have been noticed. These issues were seen only sporadically on specific machines.
 
 #### Caching
 
-Browser caching and bandwidth - discuss page size and data minification. GZIP. 4Play uses HTML5 app-manifest
+In order to reduce bandwidth and maximize the browser caching, the team leveraged content minification and image compression modules. The compression module focused on GZIPing the content before serving it to the client. This (if compatible with the browser) further reduces the webpage footprint. Ultimately, the team reduced the bandwidth to <1MB for the models/records pages as seen [here](http://tools.pingdom.com/fpt/#!/erPd3E/4playdb.me). The home page however has a larger footprint at [2.1MB](http://tools.pingdom.com/fpt/#!/0ptR8/4playdb.me/platforms). A combination of pre-processing and post-processing allowed the team to reduce the Rackspace server costs (albiet very small). Generally, the team has also noticed an initial page load time ~1.3s (cold cache) on average which provides a responsive experience. 
 
 ### Rest API Tests
 
-#### Discuss different components here...
+The team has also performed some REST API tests. These tests were conducted by performing an HTTP Request to the server and ensuring the data matches the information in the DB. In doing so, the team verified the correctness of the serialization offered by the SQLAlchemy models. Additional metrics such as response time and status code were were verified.
