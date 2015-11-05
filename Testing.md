@@ -12,7 +12,6 @@
     - [Compatibility](#compatibility)
     - [Caching](#caching)
   - [Rest API Tests](#rest-api-tests)
-    - [Discuss different components here...](#discuss-different-components-here)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
