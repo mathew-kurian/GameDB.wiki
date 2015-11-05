@@ -9,7 +9,7 @@
     2. [[Database]]  
     3. [[Rest API]]  
 6. [[Testing]]  
-7. [[Media]]  
+7. [[Content]]  
 8. [[Sources]]
 9. [[Links]]
 10. [[Conclusion]]
