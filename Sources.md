@@ -1,3 +1,12 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [Sources](#sources)
+  - [GiantBomb and IGN](#giantbomb-and-ign)
+  - [Google Images and Youtube](#google-images-and-youtube)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## Sources
 The team collected information through Restful APIs and scraping techniques as described in the sections below.
 
