@@ -74,7 +74,7 @@ The database, implemented through Python and SQLAlchemy, includes several models
 The team relied on the Python library called SQLAlchemy in order to convert the SQL entities into object relational mapping. Dubbed ORM, the mapping allows users to access the entities as objects which can then be read and modified without the direct use of SQL queries.
 
 ##### Tables
-The Table API allows users to define the mapping between SQL columns and object attributes. This ensures that all database-dependent code is both concise and readably.
+The Table API allows users to define the mapping between SQL columns and object attributes. This ensures that all database-dependent code is both concise and readable.
 
 ```Python
 class Company(Base, Serializer):
