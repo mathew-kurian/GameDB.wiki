@@ -11,18 +11,17 @@
 
 ## Cases
 
-4Play aims to allow the average user access to information on various aspects of the video games industry, as well as to provide developers with additional options regarding these data. We expect the user to execute the following actions.
+4Play aims to allow the average user access to information on various aspects of the video games industry, as well as to provide developers with additional options regarding this data. We expect the user to execute the following actions, based on the experience level of the user.
 
 ### Basic User
 
-The user can:
-* Navigate through the website through the navbar as well as hyperlinks on the pages
-* Browse through the complete database, including 3 models, on each of the homepages of the models, reached through the navbar
+The basic user can:
+* Navigate through the website, using the navbar or as hyperlinks on the pages
+* Browse through the complete database on each of the homepages of the models, reached through the navbar
 * Sort the database in order of any of the attributes
 * Access pages dedicated to a particular element (a video game, a company, or a platform)
 * Be presented with images and videos related to that element
-* Have the option to share this information through social media
-* Move from model to a related model through links
+* Move from one model to a related model through links
 * Search for a particular entity
 * Access the site through a variety of platforms, such as desktop or mobile.
 
