@@ -23,7 +23,7 @@ An integral component of the system is the Python Flask framework. The framework
 ![](http://i.imgur.com/L6mmgVC.png)  
 
 #### Preprocessor
-One major component of the Server is the preprocessor. The preprocessor prepares the JavaScript and CSS for the front end. In order to automate the process, the team employed GruntJS using the NodeJS platform. The decision to rely on the NodeJS preprocessor came after the rise in popularity of the NPM package manager which has certainly improved the flexibility of ReactJS with the aid of the open source community. The NodeJS framework also allowed for lightweight creation and maintenance of servers in JavaScript, which is the primary language used in our front-end development (semi-isomorphic).
+One major component of the Server is the preprocessor. The preprocessor prepares the JavaScript and CSS for the front end. In order to automate the process, the team employed GruntJS using the NodeJS platform. The decision to rely on the NodeJS preprocessor came after the rise in popularity of the NPM package manager which has certainly improved the flexibility of ReactJS with the aid of the open source community. The NodeJS framework also provided lightweight process manager which managed the Python server. The JavaScript framework for the preprocessor allowed the team to harness the benefits of isomorphic apps. 
 
 ##### Stack
 
