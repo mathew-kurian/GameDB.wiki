@@ -13,7 +13,7 @@ The team collected information through Restful APIs and scraping techniques as d
 
 ### GiantBomb and IGN
 
-The main content was retrieved by writing a dependency downloader. The [script](https://github.com/bluejamesbond/cs373-idb/blob/master/scripts/giantbomb/download.js) uses the exposed RESTful API in order to understand the relationships between companies, platforms, and games. Once a game is downloaded, it downloads all the related entities. During the process, the team took cautionary steps in order backup the content on the fly and ensure the reliability of the downloaded content. Team also spent time normalizing the data for presentation in the front-end.
+The main content was retrieved by writing a dependency downloader. The [script](https://github.com/bluejamesbond/cs373-idb/blob/master/scripts/giantbomb/download.js) uses the exposed RESTful API in order to understand the relationships between companies, platforms, and games. Once a game is downloaded, it downloads all the related entities. During the process, the team took cautionary steps in order backup the content on the fly and ensure the reliability of the downloaded content. The team also spent time normalizing the data for presentation in the front-end.
 
 ### Google Images and Youtube
 
