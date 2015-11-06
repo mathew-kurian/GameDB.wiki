@@ -27,7 +27,7 @@ This project requires  teamwork through the agile development process. We must f
 ### Deliverables
 
 At the end of the 6 week project duration the team ensure the following deliverables:
- - Full functional prototype of the proposed system
+ - Fully functional prototype of the proposed system
  - Unit tests for database querying
  - Repository of all code and mockups
  - Documentation and manuals including UML diagrams
