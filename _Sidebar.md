@@ -4,7 +4,7 @@
 2. [[Introduction]]
 3. [[Use Cases]]
 4. [[Requirements]]
-5. [[General Discussion of Tools and Services]]
+5. [[Tools and Services]]
 6. [[Design and Implementation]]  
     1. [[Server]]  
     2. [[Database]]  
