@@ -4,7 +4,7 @@
   - [Introduction](#introduction)
   - [Apache Solr](#apache-solr)
   - [API](#api)
-  - [UserInterface](#user-interface)
+  - [User Interface](#user-interface)
   - [Conclusion](#conclusion)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
