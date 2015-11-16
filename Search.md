@@ -13,7 +13,7 @@
 
 4PlayDB's Search Functionalities
 
-## Introduction
+# Introduction
 
 This section discusses the tools and techniques that the 4Play team used when creating the search mechanism for this web application. The explanation will begin with how the tool Solr, developed by Apache, was set up and used and how that contributed to 4Play’s search engine in the API and in the user interface.
 
