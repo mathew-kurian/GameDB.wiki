@@ -2,9 +2,9 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 - [Search](#search)
   - [Introduction](#introduction)
-  - [Apache Solr](#solr)
+  - [Apache Solr](#apache solr)
   - [API](#api)
-  - [User Interface](#ui)
+  - [User Interface](#user interface)
   - [Conclusion](#conclusion)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
