@@ -1,11 +1,11 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 - [Search](#search)
-  - [Introduction](##Introduction)
-  - [Apache Solr](##Apache Solr)
-  - [API](##API)
-  - [User Interface](##User Intefrace)
-  - [Conclusion](##Conclusion)
+  - [Introduction](#intro)
+  - [Apache Solr](#solr)
+  - [API](#api)
+  - [User Interface](#ui)
+  - [Conclusion](#conclusion)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
