@@ -5,6 +5,7 @@
 - [Conclusion](#conclusion)
   - [Phase 1](#phase-1)
   - [Phase 2](#phase-2)
+  - [Phase 3](#phase-3)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -19,3 +20,5 @@ In this phase of the project, the 4Play team has set up a preliminary web applic
 ### Phase 2
 
 With additional work in phase two, the RESTful API is actualized, allowing for developers to now make API calls into our data. We have also improved the quality of our page presentation by upgrading the format of the pages from static HTML to dynamic HTML. Now, our pages have a more flexible output of data that creates content based on the needs of the user. After these changes and improvements, we now are left with the task of creating a search engine that can traverse our database and produce precise results, based on what a user wants. With this implementation, along what the other final touches that we will put on the project in the final phase, we will have completed this project and the full capabilities of 4Play will be available to users and developers alike.
+
+### Phase 3
