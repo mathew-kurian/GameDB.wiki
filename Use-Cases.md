@@ -34,6 +34,20 @@ In addition, the more interested or advanced user can:
 * Use the RESTful API to obtain the data for their own use
 * Read more about the API through the documentation on Apiary
 
+### User Stories
+
+After some deliberation, the team was able to come up with 12 user stories and the estimated time (in hours) to implement the features listed in each story. The stories and their times (estimated with group consensus) are listed below:
+* 5 - As a user, I want to search the game database for a specific game.  From there, I want to see the details regarding the game's developers.
+* 5 - As a user, I want to search the game database for a specific game.  From there, I want to see the details regarding the game's publishers.
+* 3 - As a user, I want to search the game database for a specific game.  From there, I want to see the details regarding the game's supported platforms.
+* 5 - As a user, I want to search the company database for a specific company.  From there, I want to see the details for every game they have published.
+* 5 - As a user, I want to search the company database for a specific company.  From there, I want to see the details for every game they have developed.
+* 3 - As a user, I want to search the company database for a specific company.  From there, I want to see the details for every platform they have developed or published for.
+* 1/2 - As a user, I am very impressed by the website and would like to learn more about the developers of this web project.
+* 2 - As a user, I want to search the game database for a specific game and view the details for that game.
+* 2 - As a user, I want to search the company database for a specific company and view the details for that company.
+* 2 - As a user, I want to search the platform database for a specific platform and view the details for that platform.
+
 ### Developer
 
 While using the API, the user can:
