@@ -1,14 +1,14 @@
 ###Frontend
-*Pyjade
-*React
-*Sass
-*Bootstrap
+* Pyjade
+* React
+* Sass
+* Bootstrap
 ###Server
-*Flask
-*NodeJS
-*GruntJS
+* Flask
+* NodeJS
+* GruntJS
 ###Database
-*SQLAlchemy
+* SQLAlchemy
 ###Hosting
-*Rackspace
-*Namecheap
+* Rackspace
+* Namecheap
