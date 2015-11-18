@@ -1,1 +1,14 @@
-Put stuff summarizing usage of tools(I'm thinking just a bullet list of tools with 1 line description for each) and how Rackspace was setup (according to requirements for technical report for phase 3)
+###Frontend
+*Pyjade
+*React
+*Sass
+*Bootstrap
+###Server
+*Flask
+*NodeJS
+*GruntJS
+###Database
+*SQLAlchemy
+###Hosting
+*Rackspace
+*Namecheap
