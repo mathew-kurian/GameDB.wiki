@@ -11,6 +11,7 @@
 
 ###Database
 * SQLAlchemy
+* Solr
 
 ###Hosting
 * Rackspace
