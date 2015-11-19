@@ -1,8 +1,8 @@
 ###Frontend
 * Pyjade
 * React
-* Sass
-* Bootstrap
+* Sass -- CSS extension
+* Bootstrap 
 
 ###Server
 * Flask
