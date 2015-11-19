@@ -23,7 +23,7 @@
 ##Hosting, in more detail
 1. Setup
 
-    Create a developer account at [developer.rackspace.com](https://developer.rackspace.com/)
+    Create a developer account at [developer.rackspace.com](https://developer.rackspace.com/).
 
 2. Creating Server
 
