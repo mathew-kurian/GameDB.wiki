@@ -23,4 +23,12 @@
 ##Hosting, in more detail
 1. Setup
 
-    Create a developer account over at [developer.rackspace.com](https://developer.rackspace.com/)
+    Create a developer account at [developer.rackspace.com](https://developer.rackspace.com/)
+
+2. Creating Server
+
+   Go to [mycloud.rackspace.com](https://mycloud.rackspace.com/) and click on create a server. Follow their instructions. The server can now be accessed through `ssh root@server.ip.address`.
+
+3. Setting up Server
+
+    NodeJS has a guide [here](https://nodejs.org/en/docs/guides/anatomy-of-an-http-transaction/) that is very useful.
