@@ -1,10 +1,22 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [Summary](#summary)
+  - [Frontend](#frontend)
+  - [Server](#server)
+  - [Database](#database)
+  - [Hosting](#hosting)
+- [Hosting, in more detail](#hosting-in-more-detail)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ##Summary
 
 ###Frontend
 * [Pyjade](https://github.com/SyrusAkbary/pyjade)
 * [React](https://facebook.github.io/react/)
 * [Sass](http://sass-lang.com/)
-* [Bootstrap](http://getbootstrap.com/) 
+* [Bootstrap](http://getbootstrap.com/)
 
 ###Server
 * [Flask](http://flask.pocoo.org/)

@@ -5,6 +5,7 @@
 - [Cases](#cases)
   - [Basic User](#basic-user)
   - [Advanced User](#advanced-user)
+  - [User Stories](#user-stories)
   - [Developer](#developer)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->

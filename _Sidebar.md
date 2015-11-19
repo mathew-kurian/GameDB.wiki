@@ -8,7 +8,7 @@
 6. [[Design and Implementation]]  
     1. [[Server]]  
     2. [[Database]]  
-    3. [[Rest API]] 
+    3. [[Rest API]]
     4. [[Search]]   
 7. [[Testing]]  
 8. [[Sources]]
