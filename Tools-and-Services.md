@@ -1,3 +1,5 @@
+##Summary
+
 ###Frontend
 * [Pyjade](https://github.com/SyrusAkbary/pyjade)
 * [React](https://facebook.github.io/react/)
@@ -17,3 +19,5 @@
 ###Hosting
 * [Rackspace](http://www.rackspace.com/)
 * [Namecheap](https://www.namecheap.com/)
+
+##Hosting, in more detail
