@@ -1,18 +1,19 @@
 ###Frontend
-* Pyjade
-* React
-* Sass -- CSS extension
-* Bootstrap 
+* [Pyjade](https://github.com/SyrusAkbary/pyjade)
+* [React](https://facebook.github.io/react/)
+* [Sass](http://sass-lang.com/)
+* [Bootstrap](http://getbootstrap.com/) 
 
 ###Server
-* Flask
-* NodeJS
-* GruntJS
+* [Flask](http://flask.pocoo.org/)
+* [NodeJS](https://nodejs.org/en/)
+* [GruntJS](http://gruntjs.com/)
 
 ###Database
-* SQLAlchemy
-* Solr
+* [SQLAlchemy](http://www.sqlalchemy.org/)
+* [MySQL](https://www.mysql.com/)
+* [Apache Solr](http://lucene.apache.org/solr/)
 
 ###Hosting
-* Rackspace
-* Namecheap
+* [Rackspace](http://www.rackspace.com/)
+* [Namecheap](https://www.namecheap.com/)
