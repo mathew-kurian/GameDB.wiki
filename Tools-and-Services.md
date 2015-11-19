@@ -21,18 +21,18 @@
 * [Namecheap](https://www.namecheap.com/)
 
 ##Hosting, in more detail
-1. Setup
+1. **Setup**
 
     Create a developer account at [developer.rackspace.com](https://developer.rackspace.com/).
 
-2. Creating Server
+2. **Creating Server**
 
    Go to [mycloud.rackspace.com](https://mycloud.rackspace.com/) and click on create a server. Follow their instructions. The server can now be accessed through `ssh root@server.ip.address`.
 
-3. Setting up Server
+3. **Setting up Server**
 
     NodeJS has a guide [here](https://nodejs.org/en/docs/guides/anatomy-of-an-http-transaction/) that is very useful.
 
-4. Setting up Flask
+4. **Setting up Flask**
 
     Refer to Flask's Quickstart tutorial [here](http://flask.pocoo.org/docs/0.10/quickstart/).
