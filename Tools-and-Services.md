@@ -21,3 +21,5 @@
 * [Namecheap](https://www.namecheap.com/)
 
 ##Hosting, in more detail
+1. Setup
+
