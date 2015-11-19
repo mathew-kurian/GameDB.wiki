@@ -23,3 +23,4 @@
 ##Hosting, in more detail
 1. Setup
 
+    Create a developer account over at [developer.rackspace.com](developer.rackspace.com)
