@@ -25,12 +25,12 @@ The starting point for implementing a search feature was the tool called Solr, b
 
 ##API
 
-For the search feature in our API, a search API call would make a HTTP request to Solr to get the data. We have configured this to return 10 relevant results at a time and the fields that this would return consists of the name, the id, and the description of the relevant document. The Solr data would in turn be converted into JSON data that consists of the list of 10 results and this data would be fed back to the developer making the API call. Zero-based indexing is supported so that a developer making an API call can get a certain subset of data. For example, if search at index 1 is made, then a list of the results from 10 – 19 will be returned. This feature is useful in the API calls, as well as for the different lists displayed in the user interface.
+For the search feature in our API, a search API call would make a HTTP request to Solr to get the data. We have configured this to return relevant results under each data model and the fields that this would return consists of the name, the id, and the description of the relevant document. The Solr data would in turn be converted into JSON data that consists of the list of 10 results and this data would be fed back to the developer making the API call. Indexing is supported so that a developer making an API call can get a certain subset of the results. In addition, an offset is provided to give a developer a starting point from which they can obtain data. This feature is useful in the API calls, as well as for the different lists displayed in the user interface.
 
 
 ##User Interface
 
-The search feature in the user interface runs similarly to the functionality of the search feature for the API call. When a user types into the search bar and hits enter, a request to Solr is made and JSON data is returned that is similar to the data returned in an API call. From here, this data is output in a list of clickable links that will open the page that contains that specific document. Next and back buttons are used to go to either the next 10 results or the previous 10 results. With this implementation, our search feature is very easy to use and provides relevant data immediately for a user.
+The search feature in the user interface runs similarly to the functionality of the search feature for the API call. When a user types into the search bar and hits enter, a request to Solr is made and JSON data is returned that is similar to the data returned in an API call. From here, this data is output in a list of clickable links that will open the page that contains that specific document. With this implementation, our search feature is very easy to use and provides relevant data immediately for a user.
 
 
 ##Conclusion
