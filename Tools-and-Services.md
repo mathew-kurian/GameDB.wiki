@@ -27,7 +27,7 @@
 
 2. **Creating Server**
 
-   Go to [mycloud.rackspace.com](https://mycloud.rackspace.com/) and click on create a server. Follow their instructions. The server can now be accessed through `ssh root@server.ip.address`.
+   Go to [mycloud.rackspace.com](https://mycloud.rackspace.com/) and click on create a server. Follow their instructions. The server can now be accessed through `ssh root@server.ip.address`. Remember to also set up the purchased domain to point to this IP address.
 
 3. **Setting up Server**
 
