@@ -32,3 +32,7 @@
 3. Setting up Server
 
     NodeJS has a guide [here](https://nodejs.org/en/docs/guides/anatomy-of-an-http-transaction/) that is very useful.
+
+4. Setting up Flask
+
+    Refer to Flask's Quickstart tutorial [here](http://flask.pocoo.org/docs/0.10/quickstart/).
