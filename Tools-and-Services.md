@@ -62,7 +62,7 @@ A Python framework was used to create the web server which served all the conten
 - **`pysolr`**: Used to interface with the local Solr instance
 
 ### Media
-In order build a set of related media, the team scraped Google Images and Youtube. The content is then presented on the website. When a picture does not load in the front-end, the application tries to fetch another image in hopes of replacing broken media.Both aesthetic and performance implications were taken into consideration when acquiring the resources.
+In order build a set of related media, the team scraped Google Images and Youtube. The content is then presented on the website. When a picture does not load in the front-end, the application tries to fetch another image in hopes of replacing broken media. Both aesthetic and performance implications were taken into consideration when acquiring the resources.
 
 ### Other
 - **MySQL**: Used to store all the information presented in the website
