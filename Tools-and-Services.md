@@ -18,8 +18,8 @@
 The following section focuses on the services, libraries, and frameworks we relied on for the 3 web components: hosting, front-end, and backend.
 
 ### Hosting
-- Rackspace](http://www.rackspace.com/)
-- Namecheap](https://www.namecheap.com/)
+- [Rackspace](http://www.rackspace.com/)
+- [Namecheap](https://www.namecheap.com/)
 
 #### Setup
 
