@@ -13,11 +13,9 @@
 
 ## Search
 
-4PlayDB's Search Functionalities
-
 ### Introduction
 
-This section discusses the tools and techniques that the 4Play team used when creating the search mechanism for this web application. The explanation will begin with how the tool Solr, developed by Apache, was set up and used and how that contributed to 4Play’s search engine in the API and in the user interface. The explanation will conclude with a description of how this feature enhances our site.
+Users of the site would probably want to be able to look for a particular game without having to look through an entire database for it. Therefore, a search was implemented as part of Phase 3. This section discusses the tools and techniques that the 4Play team used when creating the search mechanism for this web application. The explanation will begin with how the tool Solr, developed by Apache, was set up and used and how that contributed to 4Play’s search engine in the API and in the user interface. The explanation will conclude with a description of how this feature enhances our site.
 
 
 ### Apache Solr
