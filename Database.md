@@ -52,6 +52,77 @@ Additionally, the team designed a `URLs` table to store information about embedd
 ⁺ Retrieved on access by SQLAlchemy  
 ⁺⁺ View
 
+**Attribute Explanations**
+
+1. Games
+
+    * ID -- unique number given to each entity in a model
+    * Name -- the name of the entity
+    * Release Date -- release date of the game
+    * Genre - genre of the game (action, strategy, etc)
+    * Description -- summary of the game
+    * Deck -- a shorter version of the summary
+    * Videos -- related videos
+    * Images -- related images
+    * Developers -- Companies which developed the game
+    * Publishers -- Companies which published the game
+    * Platforms -- platforms which the game was released on
+
+2. Companies
+
+    * ID -- unique number given to each entity in a model
+    * Name -- the name of the entity
+    * LocationAddress -- address of the company
+    * LocationCity -- city in which the company is located in
+    * LocationState -- state in which the company is located in
+    * LocationCountry -- country in which the company is located in
+    * Phone -- the company's phone number
+    * Website -- link to the company's site
+    * Description -- description of the company
+    * DevelopedGames -- list of games that was developed by the company
+    * PublishedGames -- list of games that was published by the company
+    * Platforms -- platforms which the company has released games for
+
+3. Platforms 
+
+    * ID -- unique number given to each entity in a model
+    * Name -- the name of the entity
+    * ReleaseDate -- release date of the platform
+    * Price -- price of the platform
+    * OnlineSupport -- whether or not the platform has online support
+    * Description -- description of the platform
+    * Deck -- shorter description
+    * Companies -- companies which has released games for this platform
+    * Games -- games available on this platform
+
+4. GamePlatform
+
+    * Game_ID -- ID of the game to connect to the platform
+    * Platform_ID -- ID of the platform to connect to the game
+    * Game_Deck -- deck of the game
+    * Platform_Deck -- deck of the platform
+
+5. GameCompany
+
+    * Game_ID -- ID of the game to connect to the company
+    * Company_ID -- ID of the company to connect to the game
+    * Game_Deck -- deck of the game
+    * Company_Deck -- deck of the company
+
+6. CompanyPlatform
+
+    * Company_ID -- ID of the company to connect to the platform
+    * Platform_ID -- ID of the platform to connect to the company
+    * Platform_Deck -- deck of the platform
+    * Company_Deck -- deck of the company
+
+7. URLs
+
+    * ID -- unique number given to each entity in a model
+    * Source -- source of the URL
+    * Entity_ID -- ID of the entity the embedded URL is for
+    * Entity_Type -- type of the entity
+
 #### Relationships Between Models
 
 Many of the models contain interconnected information. For example, Games has the attribute Publisher, which are itself a model. For details on how models are related to each other, refer to the class diagram in the previous section. As such, the user will be able to move from model to model through links. In terms of data modeling, the team has placed importance in understanding the association relationships between the models and ensuring the foreign key constraint is applied on the dataset. Additionally, due to the many-to-many relationships that were encountered in the initial diagrams, the team has introduced association tables between Games and Companies as well as between Games and Platforms. Since the underlying database management service (DBMS) follows the relational algebra techniques (RDBMS), understanding the relationship to the Platform table can be achieved via an innerjoin with the association tables. This allows for us to efficiently query information between Companies and Platforms. Since there are connected tables, there are two association tables:
