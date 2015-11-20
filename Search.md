@@ -30,7 +30,7 @@ For the search feature in our API, a search API call would make a HTTP request t
 
 ### User Interface
 
-The search feature in the user interface runs similarly to the functionality of the search feature for the API call. When a user types into the search bar and hits enter, a request to Solr is made and JSON data is returned that is similar to the data returned in an API call. From here, this data is output in a list of clickable links that will open the page that contains that specific document. With this implementation, our search feature is very easy to use and provides relevant data immediately for a user.
+The search feature in the user interface runs similarly to the functionality of the search feature for the API call. When a user types into the search bar and hits enter, a request to Solr is made and JSON data is returned that is similar to the data returned in an API call. From here, this data is outputted in the form of a list of clickable links that will open the page that contains that specific document. With this implementation, our search feature is very easy to use and provides relevant data immediately for a user.
 
 
 ### Conclusion
