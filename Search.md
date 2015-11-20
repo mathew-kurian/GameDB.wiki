@@ -25,7 +25,7 @@ The starting point for implementing a search feature is a tool called Solr by Ap
 
 ### API
 
-For the search feature in our API, a search API call would make a HTTP request to Solr to get the data. We have configured this to return relevant results under each data model and the fields that this would return consists of the name, the id, and the description of the relevant document. The Solr data would in turn be converted into JSON data that consists of the list of 10 results and this data would be fed back to the developer making the API call. Indexing is supported so that a developer making an API call can get a certain subset of the results. In addition, an offset is provided to give a developer a starting point from which they can obtain data. This feature is useful in the API calls, as well as for the different lists displayed in the user interface.
+For the search feature in our API, a search API call would make a HTTP request to Solr to retrieve the data. We have configured this to return the relevant results under each data model, and the returned fields consists of the name, the ID, and the description of the relevant document. The Solr data would in turn be converted into JSON data of the list of results, and this data would be presented to the developer making the search call. Indexing is supported so that a developer making an API call can get a certain subset of the results. In addition, an offset is provided to give a developer a starting point from which they can obtain data. This feature is useful in the API calls, as well as for the different lists displayed in the user interface.
 
 
 ### User Interface
