@@ -20,7 +20,7 @@ Users of the site would probably want to be able to look for a particular game w
 
 ### Apache Solr
 
-The starting point for implementing a search feature was the tool called Solr, by Apache. This tool indexed the json files that provided data for the database models and created a mapping between words and documents. With this, it was possible to simply use Solr’s querying feature to query words and find the respective documents that matched this query. The query will hit on a document if the name or description contains the word or words that were searched for. This query feature was very useful in the development of the search capability in our API.
+The starting point for implementing a search feature is a tool called Solr by Apache. This tool indexes json files that provide data for the database models and create a mapping between words and documents. With this, it is possible to simply use Solr’s querying feature to query words and find the respective documents that matched this query. The query will hit on a document if the name or description contains the word or words that were searched for. This query feature was very useful in the development of the search capability in our API.
 
 
 ### API
